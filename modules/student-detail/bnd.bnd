@@ -1,0 +1,7 @@
+Bundle-Name: student-detail
+Bundle-SymbolicName: student.detail
+Bundle-Version: 1.0.0
+Export-Package: student.detail.constants
+Provide-Capability:\
+	liferay.language.resources;\
+		resource.bundle.base.name="content.Language"

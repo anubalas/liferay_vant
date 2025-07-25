@@ -1,0 +1,7 @@
+Bundle-Name: student-portal-web
+Bundle-SymbolicName: com.student
+Bundle-Version: 1.0.0
+Export-Package: com.student.constants
+Provide-Capability:\
+	liferay.language.resources;\
+		resource.bundle.base.name="content.Language"
